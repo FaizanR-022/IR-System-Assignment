@@ -1,0 +1,11 @@
+{
+  "name": "cs4051-ir-assignment1",
+  "version": "1.0.0",
+  "description": "Boolean IR System - CS4051 Assignment 1",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "build": "node build_index.js",
+    "start": "node server.js"
+  }
+}
